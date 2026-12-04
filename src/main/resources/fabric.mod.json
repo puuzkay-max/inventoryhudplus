@@ -1,0 +1,23 @@
+{
+	"schemaVersion": 1,
+	"id": "inventoryhudplus",
+	"version": "${version}",
+	"name": "Inventory HUD+",
+	"description": "A lightweight, fully customizable HUD showing armor durability, offhand item, potion effects and coordinates without opening your inventory.",
+	"authors": [],
+	"contact": {},
+	"license": "MIT",
+	"icon": "assets/inventoryhudplus/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"com.inventoryhudplus.client.InventoryHudPlusClient"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"fabric-api": "*",
+		"minecraft": ">=26.3 <26.4",
+		"java": ">=25"
+	}
+}

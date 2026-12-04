@@ -1,0 +1,23 @@
+# Gradle
+.gradle/
+build/
+out/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+.classpath
+.project
+.settings/
+
+# Minecraft dev environment
+run/
+remappedSrc/
+
+# Local build logs
+*-log.txt
+
+# OS
+Thumbs.db
+.DS_Store
